@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KLAAI | Home Decor & Lifestyle - สร้างบรรยากาศผ่อนคลายภายในบ้าน</title>
+    <!-- นำเข้าฟอนต์ภาษาไทยและอังกฤษสไตล์มินิมอล -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#home" class="logo-link">
+                <img src="images/logo.png" alt="KLAAI Home Decor & Lifestyle" class="logo-img">
+                <div class="logo-text">
+                    <span class="brand-name">KLAAI</span>
+                    <span class="brand-sub">HOME DECOR & LIFESTYLE</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">หน้าแรก</a></li>
+                    <li><a href="#features" class="nav-link">จุดเด่นของเรา</a></li>
+                    <li><a href="#products" class="nav-link">สินค้า</a></li>
+                    <li><a href="#promotion" class="nav-link">โปรโมชัน</a></li>
+                    <li><a href="#footer" class="nav-link">ติดต่อเรา</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-btn" id="cartBtn" aria-label="ตะกร้าสินค้า">
+                    <span>ตะกร้า</span>
+                    <span class="cart-badge" id="cartCount">0</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="เปิดเมนู">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="home">
+        <div class="hero-banner-wrapper">
+            <img src="images/banner.jpg" alt="KLAAI Home Fragrance Banner" class="hero-banner-img">
+        </div>
+        <div class="container hero-content">
+            <span class="hero-tagline">HOME FRAGRANCE & MINIMAL DECOR</span>
+            <h1 class="hero-title">เติมเต็มความสงบและกลิ่นหอม<br>ให้ทุกมุมโปรดในบ้านของคุณ</h1>
+            <p class="hero-desc">
+                ผลิตภัณฑ์เครื่องหอมและของแต่งบ้านดีไซน์เรียบง่าย ออกแบบเพื่อวัยทำงานและคนรักการแต่งบ้าน 
+                เปลี่ยนพื้นที่พักผ่อนให้กลายเป็นเซฟโซนที่อบอุ่นและผ่อนคลายตลอดทั้งวัน
+            </p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">เลือกชมสินค้า</a>
+                <a href="#promotion" class="btn btn-secondary">ดูโปรโมชันสุดคุ้ม</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FEATURES SECTION ================= -->
+    <section class="features section-padding" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">WHY CHOOSE KLAAI</span>
+                <h2 class="section-title">ความใส่ใจในทุกสัมผัสของ KLAAI</h2>
+                <p class="section-desc">ผสานความหอมละมุนจากธรรมชาติเข้ากับดีไซน์มินิมอลที่ลงตัวกับทุกสไตล์การแต่งบ้าน</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/icon-01.png" alt="เทียนหอมไขธรรมชาติ">
+                    </div>
+                    <h3>กลิ่นหอมผ่อนคลาย</h3>
+                    <p>คัดสรรน้ำมันหอมระเหยคุณภาพ ช่วยลดความเหนื่อยล้าจากการทำงาน สร้างบรรยากาศอบอุ่น</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/icon-02.png" alt="ก้านไม้หอมกระจายกลิ่นยาวนาน">
+                    </div>
+                    <h3>กระจายกลิ่นยาวนาน</h3>
+                    <p>สูตรเฉพาะที่ช่วยให้กลิ่นหอมละมุนสม่ำเสมอ อยู่ได้ทั้งวันโดยไม่ฉุนหรือแสบจมูก</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/icon-04.png" alt="ตกแต่งบ้านได้อย่างมีสไตล์">
+                    </div>
+                    <h3>ดีไซน์มินิมอลแต่งบ้านสวย</h3>
+                    <p>บรรจุภัณฑ์เรียบหรูโทนเอิร์ธโทน วางมุมไหนของบ้านหรือโต๊ะทำงานก็ช่วยเพิ่มความมีสไตล์</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/icon-05.png" alt="สารสกัดธรรมชาติปลอดภัย">
+                    </div>
+                    <h3>อ่อนโยนและเป็นมิตร</h3>
+                    <p>ผลิตจากส่วนผสมที่ปลอดภัย ไร้ควันดำ ใช้งานได้นาน เหมาะสำหรับพื้นที่พักผ่อนในทุกวัน</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="images/icon-03.png" alt="เซตของขวัญสุดพิเศษ">
+                    </div>
+                    <h3>เหมาะเป็นของขวัญคนพิเศษ</h3>
+                    <p>จัดเซตคู่พร้อมแพ็กเกจจิ้งสวยงาม มอบเป็นของขวัญขึ้นบ้านใหม่หรือโอกาสพิเศษได้อย่างประทับใจ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PRODUCTS SECTION ================= -->
+    <section class="products section-padding" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">OUR COLLECTION</span>
+                <h2 class="section-title">ผลิตภัณฑ์สร้างบรรยากาศภายในบ้าน</h2>
+                <p class="section-desc">เลือกกลิ่นหอมและรูปแบบที่ใช่ เพื่อเติมเต็มช่วงเวลาพักผ่อนของคุณ</p>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product 1: เทียนหอม 180g -->
+                <article class="product-card">
+                    <div class="product-img-box">
+                        <img src="images/product-01.jpg" alt="KLAAI Scented Candle 180 g">
+                        <span class="product-badge">ขายดี</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-category">Scented Candle</span>
+                            <span class="product-size">ปริมาณ 180 g</span>
+                        </div>
+                        <h3 class="product-title">เทียนหอม KLAAI (Scented Candle)</h3>
+                        <p class="product-desc">
+                            เทียนหอมบรรจุแก้วสีอำพันอบอุ่น ให้แสงไฟนุ่มนวลพร้อมกลิ่นหอมผ่อนคลาย 
+                            ตกแต่งบ้านได้อย่างมีสไตล์และใช้งานได้นาน
+                        </p>
+                        <ul class="product-highlights">
+                            <li>กลิ่นหอมผ่อนคลาย</li>
+                            <li>ตกแต่งบ้านได้อย่างมีสไตล์</li>
+                            <li>ใช้งานได้นาน</li>
+                        </ul>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price-label">ราคา</span>
+                                <span class="price-amount">259</span>
+                                <span class="price-unit">บาท</span>
+                            </div>
+                            <button class="btn btn-primary add-to-cart" 
+                                    data-name="เทียนหอม KLAAI (180 g)" 
+                                    data-price="259">
+                                + เพิ่มลงตะกร้า
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 2: ก้านไม้หอม 100ml -->
+                <article class="product-card">
+                    <div class="product-img-box">
+                        <img src="images/product-02.jpg" alt="KLAAI Reed Diffuser 100 ml">
+                        <span class="product-badge badge-olive">แนะนำ</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-meta">
+                            <span class="product-category">Reed Diffuser</span>
+                            <span class="product-size">ปริมาณ 100 ml</span>
+                        </div>
+                        <h3 class="product-title">ก้านไม้หอม KLAAI (Reed Diffuser)</h3>
+                        <p class="product-desc">
+                            ก้านไม้หอมกระจายกลิ่นในขวดแก้วใสดีไซน์เรียบหรู ไม่ต้องจุดไฟ 
+                            ให้กลิ่นหอมยาวนานต่อเนื่องทั่วห้องนอน ห้องนั่งเล่น หรือมุมทำงาน
+                        </p>
+                        <ul class="product-highlights">
+                            <li>กลิ่นหอมยาวนาน</li>
+                            <li>ตกแต่งบ้านได้อย่างมีสไตล์</li>
+                            <li>ใช้งานได้นาน</li>
+                        </ul>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price-label">ราคา</span>
+                                <span class="price-amount">399</span>
+                                <span class="price-unit">บาท</span>
+                            </div>
+                            <button class="btn btn-primary add-to-cart" 
+                                    data-name="ก้านไม้หอม KLAAI (100 ml)" 
+                                    data-price="399">
+                                + เพิ่มลงตะกร้า
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROMOTION SECTION ================= -->
+    <section class="promotion section-padding" id="promotion">
+        <div class="container">
+            <div class="promo-wrapper">
+                <div class="promo-image">
+                    <img src="images/promotion.png" alt="โปรโมชันชุดกลิ่นหอม 599 บาท KLAAI">
+                </div>
+                <div class="promo-content">
+                    <div class="promo-tag-group">
+                        <img src="images/icon-03.png" alt="ชุดเซตโปรโมชัน" class="promo-mini-icon">
+                        <span class="promo-kicker">KLAAI · โปรโมชันชุดกลิ่นหอมสุดคุ้ม</span>
+                    </div>
+                    <h2 class="promo-title">สร้างบรรยากาศดี ๆ ภายในบ้านของคุณ</h2>
+                    <p class="promo-desc">
+                        จับคู่ความหอมลงตัว <strong>เทียนหอมและก้านไม้หอม</strong> ดีไซน์เรียบง่าย 
+                        ให้กลิ่นอบอุ่นที่อยู่ได้ทั้งวันในราคาพิเศษ
+                    </p>
+
+                    <div class="promo-items-box">
+                        <div class="promo-item">
+                            <span>เทียนหอม 180 g</span>
+                            <strong>ปกติ 259 บาท</strong>
+                        </div>
+                        <div class="promo-plus">+</div>
+                        <div class="promo-item">
+                            <span>ก้านไม้หอม 100 ml</span>
+                            <strong>ปกติ 399 บาท</strong>
+                        </div>
+                    </div>
+
+                    <div class="promo-price-box">
+                        <div>
+                            <span class="old-price">ราคารวมปกติ 658 บาท</span>
+                            <div class="special-price">พิเศษเพียง <span>599.-</span> บาท</div>
+                        </div>
+                        <span class="save-badge">ประหยัด 59 บาท</span>
+                    </div>
+
+                    <button class="btn btn-accent btn-large add-to-cart" 
+                            data-name="ชุดโปรโมชันกลิ่นหอม (เทียนหอม 180g + ก้านไม้หอม 100ml)" 
+                            data-price="599">
+                        รับโปรโมชันชุดกลิ่นหอม 599.-
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer" id="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo-wrap">
+                    <img src="images/logo.png" alt="KLAAI Logo" class="footer-logo">
+                    <h3>KLAAI</h3>
+                </div>
+                <p>
+                    ผลิตภัณฑ์สร้างบรรยากาศภายในบ้าน กลิ่นหอมและดีไซน์เรียบง่าย 
+                    เพื่อพื้นที่พักผ่อนที่อบอุ่นและมีสไตล์ของคุณ
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>เมนูลัด</h4>
+                <ul>
+                    <li><a href="#home">หน้าแรก</a></li>
+                    <li><a href="#features">จุดเด่นของเรา</a></li>
+                    <li><a href="#products">สินค้าทั้งหมด</a></li>
+                    <li><a href="#promotion">โปรโมชันชุดกลิ่นหอม</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>ติดต่อสั่งซื้อ & สอบถาม</h4>
+                <p>เปิดบริการทุกวัน: 09:00 - 20:00 น.</p>
+                <p>Line Official: @klaai.home</p>
+                <p>Instagram / Facebook: KLAAI Home Decor & Lifestyle</p>
+                <p>อีเมล: hello@klaaihome.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 KLAAI Home Decor & Lifestyle. สงวนลิขสิทธิ์.</p>
+        </div>
+    </footer>
+
+    <!-- ================= CART MODAL ================= -->
+    <div class="modal-overlay" id="cartModal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3>รายการสั่งซื้อของคุณ</h3>
+                <button class="close-modal" id="closeModal" aria-label="ปิดหน้าต่าง">&times;</button>
+            </div>
+            <div class="modal-body" id="cartItemsContainer">
+                <p class="empty-cart-msg">ยังไม่มีสินค้าในตะกร้า</p>
+            </div>
+            <div class="modal-footer">
+                <div class="cart-total-row">
+                    <span>ยอดรวมทั้งหมด:</span>
+                    <strong id="cartTotalPrice">0 บาท</strong>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn btn-secondary" id="clearCartBtn">ล้างตะกร้า</button>
+                    <button class="btn btn-primary" id="checkoutBtn">ยืนยันการสั่งซื้อ</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">เพิ่มสินค้าลงตะกร้าเรียบร้อยแล้ว</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
